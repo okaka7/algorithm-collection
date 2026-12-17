@@ -9,6 +9,7 @@ from exercises import (
     max_subarray,
     merge_intervals,
     min_coins,
+    prime_number,
     shortest_grid_path,
     valid_brackets,
 )
@@ -49,6 +50,22 @@ class TestAlgorithms(unittest.TestCase):
         ]:
             with self.subTest(a=a, b=b):
                 self.assertEqual(euclidean_algorithm.solve(a, b), expected)
+
+    def test_prime_number(self):
+        for n, expected in [
+            (-7, False),
+            (0, False),
+            (1, False),
+            (2, True),
+            (3, True),
+            (4, False),
+            (9, False),
+            (21, False),
+            (49, False),
+            (97, True),
+        ]:
+            with self.subTest(n=n):
+                self.assertIs(prime_number.solve(n), expected)
 
     def test_binary_search(self):
         for values, target, expected in [
