@@ -26,6 +26,8 @@
 | 問題 | テーマ | 編集するファイル |
 | --- | --- | --- |
 | 線形探索（実装例） | 探索 | [linear_search.py](exercises/linear_search.py) |
+| 階乗を求める（実装例） | 反復計算 | [factorial.py](exercises/factorial.py) |
+| 最大公約数を求める（実装例） | ユークリッドの互除法 | [euclidean_algorithm.py](exercises/euclidean_algorithm.py) |
 | 最初に現れる位置を探す | 二分探索 | [binary_search.py](exercises/binary_search.py) |
 | 一度だけ現れる最初の文字 | 辞書 | [first_unique.py](exercises/first_unique.py) |
 | 括弧の対応を調べる | スタック | [valid_brackets.py](exercises/valid_brackets.py) |

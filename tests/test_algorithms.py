@@ -2,6 +2,8 @@ import unittest
 
 from exercises import (
     binary_search,
+    euclidean_algorithm,
+    factorial,
     first_unique,
     linear_search,
     max_subarray,
@@ -22,6 +24,31 @@ class TestAlgorithms(unittest.TestCase):
         ]:
             with self.subTest(values=values, target=target):
                 self.assertEqual(linear_search.solve(values, target), expected)
+
+    def test_factorial(self):
+        for n, expected in [(0, 1), (1, 1), (5, 120), (10, 3628800)]:
+            with self.subTest(n=n):
+                self.assertEqual(factorial.solve(n), expected)
+
+    def test_factorial_negative(self):
+        with self.assertRaises(ValueError):
+            factorial.solve(-1)
+
+    def test_euclidean_algorithm(self):
+        for a, b, expected in [
+            (48, 18, 6),
+            (18, 48, 6),
+            (17, 13, 1),
+            (7, 7, 7),
+            (-48, 18, 6),
+            (48, -18, 6),
+            (-48, -18, 6),
+            (0, -9, 9),
+            (-9, 0, 9),
+            (0, 0, 0),
+        ]:
+            with self.subTest(a=a, b=b):
+                self.assertEqual(euclidean_algorithm.solve(a, b), expected)
 
     def test_binary_search(self):
         for values, target, expected in [
